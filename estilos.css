@@ -88,7 +88,10 @@ body {
   display: block;
 }
 
-.contenedor:has(#decisiones:target) {
+.contenedor:has(#decisiones:target),
+.contenedor:has(#familias:target),
+.contenedor:has(#matriz:target),
+.contenedor:has(#cierre:target) {
   max-width: 900px;
 }
 
@@ -390,9 +393,103 @@ th {
   overflow-x: auto;
 }
 
+/* ---------- Sesión 6: elección de modelo ---------- */
+.menu-modelo {
+  border-top: none;
+  padding-top: 0;
+}
+
+.menu-modelo a {
+  background-color: #ffe9d6;
+  color: #a2470c;
+}
+
+.menu-modelo a:hover {
+  background-color: #ffd5b0;
+}
+
+#familias, #matriz, #cierre {
+  width: 100%;
+}
+
+.comparacion-3 .tarjeta {
+  min-width: 0;
+}
+
+.resultado-aviso {
+  background-color: #fff3c4;
+  color: #5c4500;
+}
+
+.decisiones .comparacion {
+  margin-bottom: 12px;
+}
+
+.decisiones .resultado-ok {
+  margin-bottom: 12px;
+}
+
+.decisiones .boton {
+  margin-right: 6px;
+}
+
+.matriz td,
+.matriz th {
+  text-align: center;
+}
+
+.matriz td:first-child,
+.matriz th:first-child {
+  text-align: left;
+}
+
+.matriz .total {
+  font-weight: bold;
+  color: #2b2a6f;
+}
+
+.matriz .gana {
+  background-color: #dff5ea;
+}
+
+.fila-peso td {
+  background-color: #fff3d6;
+  font-weight: bold;
+  color: #8a5a00;
+}
+
+.peso {
+  width: 64px;
+  padding: 6px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.chip {
+  background-color: #eeeafd;
+  color: #3a2bb5;
+  padding: 6px 12px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
 /* ---------- Pantallas pequeñas ---------- */
 @media (max-width: 480px) {
   .encabezado h1 {
     font-size: 20px;
+  }
+
+  .comparacion-3 {
+    flex-direction: column;
   }
 }
